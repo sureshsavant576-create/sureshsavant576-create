@@ -74,11 +74,11 @@
   </g>
 
   <!-- Readability Backdrop Behind Text -->
-  <rect x="292" y="76" width="584" height="242" rx="8" fill="#030805" fill-opacity="0.72"/>
+  <rect x="292" y="84" width="584" height="224" rx="8" fill="#030805" fill-opacity="0.72"/>
 
   <!-- Command Prompt Line -->
   <text x="26" y="60" font-family="'Courier New', Consolas, monospace" font-size="13">
-    <tspan fill="#00ff41" font-weight="bold">suresh@sureshsavant576-create</tspan><tspan fill="#8b949e">:~$</tspan> <tspan fill="#e6edf3">gh-fetch --profile --stack</tspan>
+    <tspan fill="#00ff41" font-weight="bold">suresh@sureshsavant576-create</tspan><tspan fill="#8b949e">:~$</tspan> <tspan fill="#e6edf3">gh-fetch --profile</tspan>
   </text>
 
   <!-- Pulsing Green Block-Pixel GitHub Octocat Silhouette -->
@@ -115,22 +115,19 @@
   </rect>
 
   <!-- System Info -->
-  <g font-family="'Courier New', Consolas, monospace" font-size="13">
-    <text x="305" y="98" fill="#00ff41" font-weight="bold">suresh@sureshsavant576-create</text>
-    <text x="305" y="114" fill="#2d5a3e">------------------------------------------------</text>
+  <g font-family="'Courier New', Consolas, monospace" font-size="13.5">
+    <text x="305" y="108" fill="#00ff41" font-weight="bold">suresh@sureshsavant576-create</text>
+    <text x="305" y="126" fill="#2d5a3e">---------------------------------------</text>
 
-    <text x="305" y="136"><tspan fill="#00ff41" font-weight="bold">Name</tspan><tspan fill="#6e8f7b">       : </tspan><tspan fill="#e6edf3">Suresh Kishor Savant</tspan></text>
-    <text x="305" y="156"><tspan fill="#00ff41" font-weight="bold">Role</tspan><tspan fill="#6e8f7b">       : </tspan><tspan fill="#e6edf3">Full Stack Developer | Java &amp; Python</tspan></text>
-    <text x="305" y="176"><tspan fill="#00ff41" font-weight="bold">Education</tspan><tspan fill="#6e8f7b">  : </tspan><tspan fill="#e6edf3">B.E. CSE @ VVCE, Mysuru (CGPA: 7.96/10)</tspan></text>
-    <text x="305" y="196"><tspan fill="#00ff41" font-weight="bold">Backend</tspan><tspan fill="#6e8f7b">    : </tspan><tspan fill="#c9d1d9">Java, Spring Boot, Hibernate, FastAPI, Node.js</tspan></text>
-    <text x="305" y="216"><tspan fill="#00ff41" font-weight="bold">Frontend</tspan><tspan fill="#6e8f7b">   : </tspan><tspan fill="#c9d1d9">React 19, Next.js 15, TypeScript, Tailwind CSS</tspan></text>
-    <text x="305" y="236"><tspan fill="#00ff41" font-weight="bold">Databases</tspan><tspan fill="#6e8f7b">  : </tspan><tspan fill="#c9d1d9">PostgreSQL (Supabase, RLS, pgvector), SQLite</tspan></text>
-    <text x="305" y="256"><tspan fill="#00ff41" font-weight="bold">Infra/Test</tspan><tspan fill="#6e8f7b"> : </tspan><tspan fill="#c9d1d9">Docker, Jenkins CI/CD, Render, Pytest</tspan></text>
-    <text x="305" y="276"><tspan fill="#00ff41" font-weight="bold">CS Core</tspan><tspan fill="#6e8f7b">    : </tspan><tspan fill="#c9d1d9">OOP, DSA, DBMS, OS, Computer Networks</tspan></text>
+    <text x="305" y="152"><tspan fill="#00ff41" font-weight="bold">Name</tspan><tspan fill="#6e8f7b">      : </tspan><tspan fill="#e6edf3">Suresh Kishor Savant</tspan></text>
+    <text x="305" y="178"><tspan fill="#00ff41" font-weight="bold">Role</tspan><tspan fill="#6e8f7b">      : </tspan><tspan fill="#e6edf3">Full Stack Developer</tspan></text>
+    <text x="305" y="204"><tspan fill="#00ff41" font-weight="bold">Backend</tspan><tspan fill="#6e8f7b">   : </tspan><tspan fill="#c9d1d9">Java, Spring Boot, FastAPI</tspan></text>
+    <text x="305" y="230"><tspan fill="#00ff41" font-weight="bold">Frontend</tspan><tspan fill="#6e8f7b">  : </tspan><tspan fill="#c9d1d9">React, Next.js, TypeScript</tspan></text>
+    <text x="305" y="256"><tspan fill="#00ff41" font-weight="bold">Database</tspan><tspan fill="#6e8f7b">  : </tspan><tspan fill="#c9d1d9">PostgreSQL, Docker</tspan></text>
   </g>
 
   <!-- Neofetch Color Swatches -->
-  <g transform="translate(305, 294)">
+  <g transform="translate(305, 282)">
     <rect x="0" y="0" width="22" height="14" rx="2" fill="#0d1117"/>
     <rect x="26" y="0" width="22" height="14" rx="2" fill="#ff5f56"/>
     <rect x="52" y="0" width="22" height="14" rx="2" fill="#00ff41"/>

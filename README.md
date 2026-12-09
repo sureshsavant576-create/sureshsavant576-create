@@ -100,7 +100,7 @@
   <img src="./assets/tech-arsenal-banner.svg" alt="Tech Arsenal" width="100%" />
   <br/><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,fastapi,flask,js,ts,react,nextjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,jenkins,git,github,vite&perline=11&theme=dark" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,ts,react,nextjs,nodejs,postgres,docker,git&perline=11&theme=dark" alt="Tech Stack Icons" />
   </a>
 </div>
 
