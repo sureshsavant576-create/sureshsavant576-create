@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150" role="img" aria-label="Testing, DevOps and CS Fundamentals">
+  <rect x="1" y="1" width="438" height="148" rx="10" fill="#060c09" stroke="#183b27" stroke-width="1.5"/>
+  <rect x="16" y="16" width="8" height="22" rx="2" fill="#00ff41"/>
+  <text x="34" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">CS Core, Testing &amp; CI/CD</text>
+  <text x="20" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">Grounded in OOP, DSA, DBMS, OS, and Networks;</text>
+  <text x="20" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">containerized deployments and automated test suites.</text>
+  <g font-family="'Courier New', Consolas, monospace" font-size="10.5" fill="#7dff9b">
+    <rect x="20" y="102" width="66" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="53" y="117" text-anchor="middle">Docker</text>
+    <rect x="94" y="102" width="76" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="132" y="117" text-anchor="middle">Jenkins</text>
+    <rect x="178" y="102" width="68" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="212" y="117" text-anchor="middle">Pytest</text>
+    <rect x="254" y="102" width="88" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="298" y="117" text-anchor="middle">OOP / DSA</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150" role="img" aria-label="Relational Databases and Security">
+  <rect x="1" y="1" width="438" height="148" rx="10" fill="#060c09" stroke="#183b27" stroke-width="1.5"/>
+  <rect x="16" y="16" width="8" height="22" rx="2" fill="#00ff41"/>
+  <text x="34" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Databases, Security &amp; Auth</text>
+  <text x="20" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">Designing normalized schemas, Row Level Security,</text>
+  <text x="20" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">signed HTTP-only sessions, and rate-limited APIs.</text>
+  <g font-family="'Courier New', Consolas, monospace" font-size="10.5" fill="#7dff9b">
+    <rect x="20" y="102" width="92" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="66" y="117" text-anchor="middle">PostgreSQL</text>
+    <rect x="120" y="102" width="82" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="161" y="117" text-anchor="middle">pgvector</text>
+    <rect x="210" y="102" width="68" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="244" y="117" text-anchor="middle">SQLite</text>
+    <rect x="286" y="102" width="82" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="327" y="117" text-anchor="middle">Supabase</text>
+  </g>
+</svg>

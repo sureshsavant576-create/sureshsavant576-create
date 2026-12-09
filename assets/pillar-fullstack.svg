@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150" role="img" aria-label="Full-Stack SaaS and Applied AI">
+  <rect x="1" y="1" width="438" height="148" rx="10" fill="#060c09" stroke="#183b27" stroke-width="1.5"/>
+  <rect x="16" y="16" width="8" height="22" rx="2" fill="#00ff41"/>
+  <text x="34" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Full-Stack SaaS &amp; Applied AI</text>
+  <text x="20" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">Shipping multi-tenant web platforms paired with</text>
+  <text x="20" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#9eaab6">3-stage OpenCV, OCR, and vector-retrieval pipelines.</text>
+  <g font-family="'Courier New', Consolas, monospace" font-size="10.5" fill="#7dff9b">
+    <rect x="20" y="102" width="82" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="61" y="117" text-anchor="middle">Next.js 15</text>
+    <rect x="110" y="102" width="74" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="147" y="117" text-anchor="middle">React 19</text>
+    <rect x="192" y="102" width="90" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="237" y="117" text-anchor="middle">TypeScript</text>
+    <rect x="290" y="102" width="68" height="22" rx="5" fill="#0a2013" stroke="#1d5635"/>
+    <text x="324" y="117" text-anchor="middle">OpenCV</text>
+  </g>
+</svg>

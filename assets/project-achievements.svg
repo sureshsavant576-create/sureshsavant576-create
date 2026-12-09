@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 185" width="440" height="185" role="img" aria-label="Hackathons and Academic Achievements">
+  <rect x="1" y="1" width="438" height="183" rx="10" fill="#060c09" stroke="#1b432c" stroke-width="1.5"/>
+
+  <text x="20" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#00ff41">Research &amp; Hackathons</text>
+  <rect x="312" y="16" width="108" height="20" rx="5" fill="#0b2416" stroke="#1f633b"/>
+  <text x="366" y="30" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#7dff9b">MILESTONES</text>
+
+  <text x="20" y="60" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">• ICoRD 2027 (IISc Bengaluru)</text>
+  <text x="30" y="77" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#9eaab6">Abstract accepted: "OpenCritic-Design" AI Feedback</text>
+
+  <text x="20" y="103" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">• CodeNexus India 2026 — Top 50 Finalist</text>
+  <text x="20" y="124" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">• Hacktoberfest Hack Day 2026 — Shortlisted</text>
+
+  <g font-family="'Courier New', Consolas, monospace" font-size="10" fill="#7dff9b">
+    <rect x="20" y="142" width="104" height="22" rx="4" fill="#0a2013" stroke="#1d5635"/>
+    <text x="72" y="157" text-anchor="middle">IISc ICoRD '27</text>
+    <rect x="132" y="142" width="114" height="22" rx="4" fill="#0a2013" stroke="#1d5635"/>
+    <text x="189" y="157" text-anchor="middle">CodeNexus Top 50</text>
+    <rect x="254" y="142" width="116" height="22" rx="4" fill="#0a2013" stroke="#1d5635"/>
+    <text x="312" y="157" text-anchor="middle">Hacktoberfest '26</text>
+  </g>
+</svg>

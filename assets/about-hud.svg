@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="About Suresh Kishor Savant JSON Overview">
+  <rect x="1" y="1" width="898" height="243" rx="10" fill="#050a08" stroke="#1b3d29" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M 1 11 Q 1 1 11 1 L 889 1 Q 899 1 899 11 L 899 30 L 1 30 Z" fill="#0a140f"/>
+  <line x1="1" y1="30" x2="899" y2="30" stroke="#163022" stroke-width="1"/>
+  <circle cx="20" cy="16" r="5" fill="#ff5f56"/>
+  <circle cx="36" cy="16" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="16" r="5" fill="#27c93f"/>
+  <text x="80" y="20" font-family="'Courier New', Consolas, monospace" font-size="11.5" fill="#6e8f7b">~/suresh/system-overview.json</text>
+  <rect x="780" y="7" width="102" height="17" rx="4" fill="#0d2b19" stroke="#1f6f3d" stroke-width="1"/>
+  <text x="831" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#00ff41">STATUS: ONLINE</text>
+
+  <!-- Left Cyber Radar / Core Panel -->
+  <rect x="18" y="44" width="190" height="184" rx="8" fill="#030705" stroke="#143321" stroke-width="1"/>
+  <circle cx="113" cy="116" r="54" fill="none" stroke="#133d24" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="113" cy="116" r="38" fill="none" stroke="#1d5e37" stroke-width="1.5"/>
+  <circle cx="113" cy="116" r="22" fill="#071f11" stroke="#00ff41" stroke-width="1.5"/>
+  <line x1="113" y1="54" x2="113" y2="178" stroke="#11331f" stroke-width="1"/>
+  <line x1="51" y1="116" x2="175" y2="116" stroke="#11331f" stroke-width="1"/>
+  <text x="113" y="120" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#00ff41">CSE</text>
+  <text x="113" y="196" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10.5" fill="#7dff9b">VVCE MYSURU</text>
+  <text x="113" y="212" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#6e8f7b">2024 – 2028 // 3RD YR</text>
+
+  <!-- Right JSON Code Block -->
+  <g font-family="'Courier New', Consolas, monospace" font-size="12.5">
+    <text x="230" y="64" fill="#8b949e">{</text>
+    <text x="248" y="86"><tspan fill="#00ff41">"engineer"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Suresh Kishor Savant"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="248" y="108"><tspan fill="#00ff41">"location"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Mandya / Mysuru, Karnataka, India"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="248" y="130"><tspan fill="#00ff41">"languages"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"Java"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Python"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"TypeScript"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"JavaScript"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"SQL"</tspan><tspan fill="#8b949e">],</tspan></text>
+    <text x="248" y="152"><tspan fill="#00ff41">"architecture"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"REST APIs"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Multi-Tenant SaaS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"CV/OCR Pipelines"</tspan><tspan fill="#8b949e">],</tspan></text>
+    <text x="248" y="174"><tspan fill="#00ff41">"fundamentals"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"OOP"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"DSA"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"DBMS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"OS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Computer Networks"</tspan><tspan fill="#8b949e">],</tspan></text>
+    <text x="248" y="196"><tspan fill="#00ff41">"highlights"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#7dff9b">"ICoRD 2027 IISc"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#7dff9b">"CodeNexus Top 50"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#7dff9b">"Hacktoberfest '26"</tspan><tspan fill="#8b949e">]</tspan></text>
+    <text x="230" y="218" fill="#8b949e">}</text>
+  </g>
+</svg>

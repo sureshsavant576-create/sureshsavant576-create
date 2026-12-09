@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" role="img" aria-label="Tech Arsenal Banner">
+  <defs>
+    <radialGradient id="arsenalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#062212" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#030705" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="128" rx="10" fill="#040806" stroke="#173824" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="128" rx="10" fill="url(#arsenalGlow)"/>
+
+  <!-- Floating Tag Pills -->
+  <g font-family="'Courier New', Consolas, monospace" font-size="10.5" fill="#7dff9b">
+    <rect x="52" y="24" width="136" height="22" rx="11" fill="#081a10" stroke="#1b5e35" stroke-width="1"/>
+    <text x="120" y="39" text-anchor="middle">JAVA &amp; SPRING</text>
+
+    <rect x="74" y="84" width="142" height="22" rx="11" fill="#081a10" stroke="#1b5e35" stroke-width="1"/>
+    <text x="145" y="99" text-anchor="middle">FASTAPI &amp; PYTHON</text>
+
+    <rect x="708" y="24" width="140" height="22" rx="11" fill="#081a10" stroke="#1b5e35" stroke-width="1"/>
+    <text x="778" y="39" text-anchor="middle">NEXT.JS &amp; REACT</text>
+
+    <rect x="684" y="84" width="146" height="22" rx="11" fill="#081a10" stroke="#1b5e35" stroke-width="1"/>
+    <text x="757" y="99" text-anchor="middle">POSTGRES &amp; DOCKER</text>
+  </g>
+
+  <!-- Title -->
+  <text x="450" y="64" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#e6edf3">
+    TECH ARSENAL
+  </text>
+  <rect x="360" y="78" width="180" height="22" rx="6" fill="#081f12" stroke="#00ff41" stroke-width="1"/>
+  <text x="450" y="93" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="11" font-weight="bold" fill="#00ff41">
+    PRODUCTION TOOLCHAIN
+  </text>
+</svg>
