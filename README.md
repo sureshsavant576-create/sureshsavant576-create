@@ -1,11 +1,14 @@
 <div align="center">
 
-<!-- Matrix Header Banner -->
+<!-- Animated Matrix Header Banner -->
 <img src="./assets/header-banner.svg" alt="Suresh Kishor Savant - Full Stack Developer" width="100%" />
 
-<br/><br/>
+<!-- Live Typing SVG Tagline -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=00FF41&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Java+%26+Python+Backend;Building+Spring+Boot+%26+FastAPI+REST+Architectures;Next.js+15+%2B+React+19+%2B+PostgreSQL+%2F+pgvector;Docker%2C+Jenkins+CI%2FCD+%26+Automated+Testing" alt="Typing SVG" />
+</p>
 
-<!-- Neofetch Terminal Profile Card -->
+<!-- Animated Neofetch Terminal Profile Card -->
 <img src="./assets/terminal-profile.svg" alt="Terminal Profile - Suresh Kishor Savant" width="100%" />
 
 <br/>
@@ -99,6 +102,18 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,fastapi,flask,js,ts,react,nextjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,jenkins,git,github,vite&perline=11&theme=dark" alt="Tech Stack Icons" />
   </a>
+</div>
+
+---
+
+### `> Contribution Snake`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </div>
 
 ---

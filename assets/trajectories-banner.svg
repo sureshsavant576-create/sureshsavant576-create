@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-label="Engineering Trajectories Banner">
   <defs>
     <radialGradient id="chipGlow" cx="50%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#030705" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -9,15 +9,36 @@
   <rect x="1" y="1" width="898" height="178" rx="10" fill="#040907" stroke="#173824" stroke-width="1.5"/>
   <rect x="1" y="1" width="898" height="178" rx="10" fill="url(#chipGlow)"/>
 
-  <!-- Circuit Traces Left -->
+  <!-- Circuit Traces -->
   <g stroke="#1b5e35" stroke-width="1.5" fill="none">
-    <path d="M 300 72 L 240 72 L 220 46 L 170 46"/>
-    <path d="M 300 90 L 170 90"/>
-    <path d="M 300 108 L 240 108 L 220 134 L 170 134"/>
-    <!-- Circuit Traces Right -->
-    <path d="M 600 72 L 660 72 L 680 46 L 730 46"/>
-    <path d="M 600 90 L 730 90"/>
-    <path d="M 600 108 L 660 108 L 680 134 L 730 134"/>
+    <path id="pL1" d="M 300 72 L 240 72 L 220 46 L 170 46"/>
+    <path id="pL2" d="M 300 90 L 170 90"/>
+    <path id="pL3" d="M 300 108 L 240 108 L 220 134 L 170 134"/>
+    <path id="pR1" d="M 600 72 L 660 72 L 680 46 L 730 46"/>
+    <path id="pR2" d="M 600 90 L 730 90"/>
+    <path id="pR3" d="M 600 108 L 660 108 L 680 134 L 730 134"/>
+  </g>
+
+  <!-- Animated Signal Pulses Traveling Along Circuit Paths -->
+  <g fill="#00ff41">
+    <circle r="3">
+      <animateMotion dur="2.2s" repeatCount="indefinite" path="M 300 72 L 240 72 L 220 46 L 170 46"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="1.8s" begin="-0.6s" repeatCount="indefinite" path="M 300 90 L 170 90"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="2.5s" begin="-1.1s" repeatCount="indefinite" path="M 300 108 L 240 108 L 220 134 L 170 134"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="2.2s" begin="-0.4s" repeatCount="indefinite" path="M 600 72 L 660 72 L 680 46 L 730 46"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="1.8s" begin="-1.0s" repeatCount="indefinite" path="M 600 90 L 730 90"/>
+    </circle>
+    <circle r="3">
+      <animateMotion dur="2.5s" begin="-1.6s" repeatCount="indefinite" path="M 600 108 L 660 108 L 680 134 L 730 134"/>
+    </circle>
   </g>
 
   <!-- Circuit Terminal Dots -->
@@ -44,8 +65,10 @@
     <text x="740" y="138">DOCKER &amp; CI/CD</text>
   </g>
 
-  <!-- Center Microchip Node -->
-  <rect x="300" y="58" width="300" height="64" rx="8" fill="#07150d" stroke="#00ff41" stroke-width="1.5"/>
+  <!-- Center Microchip Node with Pulsing Border -->
+  <rect x="300" y="58" width="300" height="64" rx="8" fill="#07150d" stroke="#00ff41" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
   <text x="450" y="88" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="2" fill="#e6edf3">
     ENGINEERING TRAJECTORIES
   </text>
