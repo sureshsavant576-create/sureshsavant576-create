@@ -8,8 +8,8 @@
   <circle cx="36" cy="16" r="5" fill="#ffbd2e"/>
   <circle cx="52" cy="16" r="5" fill="#27c93f"/>
   <text x="80" y="20" font-family="'Courier New', Consolas, monospace" font-size="11.5" fill="#6e8f7b">~/suresh/system-overview.json</text>
-  <rect x="780" y="7" width="102" height="17" rx="4" fill="#0d2b19" stroke="#1f6f3d" stroke-width="1"/>
-  <text x="831" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#00ff41">STATUS: ONLINE</text>
+  <rect x="774" y="7" width="108" height="17" rx="4" fill="#0d2b19" stroke="#1f6f3d" stroke-width="1"/>
+  <text x="828" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" fill="#00ff41">CSE // 2024–2028</text>
 
   <!-- Left Cyber Radar / Core Panel -->
   <rect x="18" y="44" width="190" height="184" rx="8" fill="#030705" stroke="#143321" stroke-width="1"/>
@@ -30,7 +30,7 @@
     <text x="248" y="130"><tspan fill="#00ff41">"languages"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"Java"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Python"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"TypeScript"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"JavaScript"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"SQL"</tspan><tspan fill="#8b949e">],</tspan></text>
     <text x="248" y="152"><tspan fill="#00ff41">"architecture"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"REST APIs"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Multi-Tenant SaaS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"CV/OCR Pipelines"</tspan><tspan fill="#8b949e">],</tspan></text>
     <text x="248" y="174"><tspan fill="#00ff41">"fundamentals"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#ffd580">"OOP"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"DSA"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"DBMS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"OS"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#ffd580">"Computer Networks"</tspan><tspan fill="#8b949e">],</tspan></text>
-    <text x="248" y="196"><tspan fill="#00ff41">"highlights"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#7dff9b">"ICoRD 2027 IISc"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#7dff9b">"CodeNexus Top 50"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#7dff9b">"Hacktoberfest '26"</tspan><tspan fill="#8b949e">]</tspan></text>
+    <text x="248" y="196"><tspan fill="#00ff41">"highlights"</tspan><tspan fill="#8b949e">: [</tspan><tspan fill="#7dff9b">"CodeNexus India 2026 Top 50"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#7dff9b">"Hacktoberfest Hack Day '26"</tspan><tspan fill="#8b949e">]</tspan></text>
     <text x="230" y="218" fill="#8b949e">}</text>
   </g>
 </svg>

@@ -68,10 +68,8 @@
     <rect x="114" y="176" width="26" height="12"/>
   </g>
 
-  <!-- Blinking Cursor Under Logo -->
-  <rect x="55" y="294" width="10" height="16" fill="#00ff41">
-    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
-  </rect>
+  <!-- Static Cursor Under Logo -->
+  <rect x="55" y="294" width="10" height="16" fill="#00ff41"/>
 
   <!-- Right Side: System Info / Neofetch Data -->
   <g font-family="'Courier New', Consolas, monospace" font-size="13">
@@ -85,7 +83,7 @@
     <text x="305" y="216"><tspan fill="#00ff41" font-weight="bold">Frontend</tspan><tspan fill="#6e8f7b">   : </tspan><tspan fill="#c9d1d9">React 19, Next.js 15, TypeScript, Tailwind CSS</tspan></text>
     <text x="305" y="236"><tspan fill="#00ff41" font-weight="bold">Databases</tspan><tspan fill="#6e8f7b">  : </tspan><tspan fill="#c9d1d9">PostgreSQL (Supabase, RLS, pgvector), SQLite</tspan></text>
     <text x="305" y="256"><tspan fill="#00ff41" font-weight="bold">Infra/Test</tspan><tspan fill="#6e8f7b"> : </tspan><tspan fill="#c9d1d9">Docker, Jenkins CI/CD, Render, Pytest</tspan></text>
-    <text x="305" y="276"><tspan fill="#00ff41" font-weight="bold">Research</tspan><tspan fill="#6e8f7b">   : </tspan><tspan fill="#7dff9b">ICoRD 2027 (IISc Bengaluru) — Accepted</tspan></text>
+    <text x="305" y="276"><tspan fill="#00ff41" font-weight="bold">CS Core</tspan><tspan fill="#6e8f7b">    : </tspan><tspan fill="#c9d1d9">OOP, DSA, DBMS, OS, Computer Networks</tspan></text>
   </g>
 
   <!-- Neofetch Terminal Color Swatches -->

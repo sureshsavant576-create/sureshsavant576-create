@@ -19,7 +19,6 @@
   <a href="mailto:sureshsavant576@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-sureshsavant576%40gmail.com-00aa2b?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=060b09" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20SWE%20INTERNSHIPS-00ff41?style=for-the-badge&labelColor=060b09" alt="Internship Status" />
 </p>
 
 </div>
@@ -84,7 +83,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/sureshsavant576-create">
-        <img src="./assets/project-achievements.svg" alt="Research and Hackathons" width="100%" />
+        <img src="./assets/project-achievements.svg" alt="Hackathons and Highlights" width="100%" />
       </a>
     </td>
   </tr>
@@ -100,18 +99,6 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,fastapi,flask,js,ts,react,nextjs,nodejs,tailwind,html,css,postgres,sqlite,supabase,docker,jenkins,git,github,vite&perline=11&theme=dark" alt="Tech Stack Icons" />
   </a>
-</div>
-
----
-
-### `> Contribution Snake`
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" width="100%" />
-  </picture>
 </div>
 
 ---
