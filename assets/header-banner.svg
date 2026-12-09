@@ -1,35 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Suresh Kishor Savant - Full Stack Developer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#020504"/>
-      <stop offset="50%" stop-color="#04100a"/>
-      <stop offset="100%" stop-color="#020504"/>
+      <stop offset="0%" stop-color="#020704"/>
+      <stop offset="50%" stop-color="#04150c"/>
+      <stop offset="100%" stop-color="#020704"/>
     </linearGradient>
-    <radialGradient id="centerGlow" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.18"/>
-      <stop offset="60%" stop-color="#00aa2b" stop-opacity="0.06"/>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#00aa2b" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="textBackdrop" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#020805" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#020805" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#020805" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="fadeMask" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#020504" stop-opacity="0.92"/>
-      <stop offset="22%" stop-color="#020504" stop-opacity="0.08"/>
-      <stop offset="78%" stop-color="#020504" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#020504" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#020504" stop-opacity="0.82"/>
+      <stop offset="18%" stop-color="#020504" stop-opacity="0.0"/>
+      <stop offset="82%" stop-color="#020504" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#020504" stop-opacity="0.86"/>
     </linearGradient>
     <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00ff41" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00ff41" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#00ff41" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="bannerClip">
       <rect width="900" height="200" rx="12"/>
     </clipPath>
     <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
+    </filter>
+    <filter id="textShadow" x="-15%" y="-25%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#000000" flood-opacity="0.95"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#00ff41" flood-opacity="0.45"/>
     </filter>
   </defs>
 
@@ -37,87 +46,77 @@
     <rect width="900" height="200" fill="url(#bgGrad)"/>
     <rect width="900" height="200" fill="url(#centerGlow)"/>
 
-    <!-- Animated Falling Matrix Rain Streams -->
-    <g font-family="'Courier New', Consolas, monospace" font-size="13" fill="#00ff41">
-      <g opacity="0.38">
-        <text x="28" y="0">0<tspan x="28" dy="18">1</tspan><tspan x="28" dy="18">A</tspan><tspan x="28" dy="18">7</tspan><tspan x="28" dy="18">0</tspan><tspan x="28" dy="18">F</tspan><tspan x="28" dy="18">1</tspan><tspan x="28" dy="18" fill="#9dffb0">9</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="4.2s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.30">
-        <text x="64" y="0">1<tspan x="64" dy="18">0</tspan><tspan x="64" dy="18">C</tspan><tspan x="64" dy="18">3</tspan><tspan x="64" dy="18">1</tspan><tspan x="64" dy="18">E</tspan><tspan x="64" dy="18" fill="#9dffb0">0</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-160; 0,210" dur="5.6s" begin="-1.5s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.42">
-        <text x="104" y="0">8<tspan x="104" dy="18">B</tspan><tspan x="104" dy="18">1</tspan><tspan x="104" dy="18">0</tspan><tspan x="104" dy="18">D</tspan><tspan x="104" dy="18">4</tspan><tspan x="104" dy="18">1</tspan><tspan x="104" dy="18">0</tspan><tspan x="104" dy="18" fill="#9dffb0">A</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-160; 0,210" dur="3.8s" begin="-2.4s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.28">
-        <text x="148" y="0">0<tspan x="148" dy="18">F</tspan><tspan x="148" dy="18">2</tspan><tspan x="148" dy="18">1</tspan><tspan x="148" dy="18">0</tspan><tspan x="148" dy="18">9</tspan><tspan x="148" dy="18" fill="#9dffb0">E</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="4.9s" begin="-0.8s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.35">
-        <text x="192" y="0">1<tspan x="192" dy="18">1</tspan><tspan x="192" dy="18">0</tspan><tspan x="192" dy="18">A</tspan><tspan x="192" dy="18">5</tspan><tspan x="192" dy="18">0</tspan><tspan x="192" dy="18">C</tspan><tspan x="192" dy="18" fill="#9dffb0">1</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-150; 0,210" dur="5.2s" begin="-3.1s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.26">
-        <text x="236" y="0">4<tspan x="236" dy="18">0</tspan><tspan x="236" dy="18">1</tspan><tspan x="236" dy="18">B</tspan><tspan x="236" dy="18">0</tspan><tspan x="236" dy="18">7</tspan><tspan x="236" dy="18" fill="#9dffb0">1</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="4.5s" begin="-1.9s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.32">
-        <text x="635" y="0">1<tspan x="635" dy="18">0</tspan><tspan x="635" dy="18">D</tspan><tspan x="635" dy="18">4</tspan><tspan x="635" dy="18">1</tspan><tspan x="635" dy="18">0</tspan><tspan x="635" dy="18" fill="#9dffb0">B</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="4.7s" begin="-0.6s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.38">
-        <text x="680" y="0">0<tspan x="680" dy="18">9</tspan><tspan x="680" dy="18">1</tspan><tspan x="680" dy="18">F</tspan><tspan x="680" dy="18">0</tspan><tspan x="680" dy="18">2</tspan><tspan x="680" dy="18">1</tspan><tspan x="680" dy="18" fill="#9dffb0">0</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-150; 0,210" dur="3.9s" begin="-2.2s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.28">
-        <text x="725" y="0">A<tspan x="725" dy="18">1</tspan><tspan x="725" dy="18">0</tspan><tspan x="725" dy="18">6</tspan><tspan x="725" dy="18">1</tspan><tspan x="725" dy="18">C</tspan><tspan x="725" dy="18" fill="#9dffb0">0</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="5.4s" begin="-1.2s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.40">
-        <text x="770" y="0">1<tspan x="770" dy="18">E</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">3</tspan><tspan x="770" dy="18">1</tspan><tspan x="770" dy="18">0</tspan><tspan x="770" dy="18">8</tspan><tspan x="770" dy="18" fill="#9dffb0">1</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-160; 0,210" dur="4.1s" begin="-2.9s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.33">
-        <text x="815" y="0">0<tspan x="815" dy="18">1</tspan><tspan x="815" dy="18">B</tspan><tspan x="815" dy="18">0</tspan><tspan x="815" dy="18">7</tspan><tspan x="815" dy="18">1</tspan><tspan x="815" dy="18" fill="#9dffb0">F</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="5.0s" begin="-0.4s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0.36">
-        <text x="862" y="0">5<tspan x="862" dy="18">0</tspan><tspan x="862" dy="18">1</tspan><tspan x="862" dy="18">D</tspan><tspan x="862" dy="18">0</tspan><tspan x="862" dy="18">9</tspan><tspan x="862" dy="18" fill="#9dffb0">1</tspan></text>
-        <animateTransform attributeName="transform" type="translate" values="0,-140; 0,210" dur="4.4s" begin="-1.7s" repeatCount="indefinite"/>
-      </g>
+    <!-- Dense Animated Matrix Rain -->
+    <g font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="700">
+      <g opacity="0.55" fill="#00d936"><text x="14" y="0">タ<tspan x="14" dy="16">シ</tspan><tspan x="14" dy="16">コ</tspan><tspan x="14" dy="16">0</tspan><tspan x="14" dy="16">ウ</tspan><tspan x="14" dy="16">イ</tspan><tspan x="14" dy="16">コ</tspan><tspan x="14" dy="16">ハ</tspan><tspan x="14" dy="16">フ</tspan><tspan x="14" dy="16">イ</tspan><tspan x="14" dy="16" fill="#39ff6a">ネ</tspan><tspan x="14" dy="16" fill="#39ff6a">F</tspan><tspan x="14" dy="16" fill="#d2ffdc">ヒ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-218; 0,220" dur="2.91s" begin="-2.16s" repeatCount="indefinite"/></g>
+      <g opacity="0.45" fill="#00d936"><text x="38" y="0">テ<tspan x="38" dy="16">0</tspan><tspan x="38" dy="16">レ</tspan><tspan x="38" dy="16">メ</tspan><tspan x="38" dy="16">ツ</tspan><tspan x="38" dy="16">ハ</tspan><tspan x="38" dy="16">レ</tspan><tspan x="38" dy="16">シ</tspan><tspan x="38" dy="16" fill="#39ff6a">コ</tspan><tspan x="38" dy="16" fill="#39ff6a">A</tspan><tspan x="38" dy="16" fill="#d2ffdc">サ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="4.25s" begin="-3.44s" repeatCount="indefinite"/></g>
+      <g opacity="0.77" fill="#00d936"><text x="62" y="0">4<tspan x="62" dy="16">セ</tspan><tspan x="62" dy="16">A</tspan><tspan x="62" dy="16">ケ</tspan><tspan x="62" dy="16">ヤ</tspan><tspan x="62" dy="16">ヲ</tspan><tspan x="62" dy="16">ヌ</tspan><tspan x="62" dy="16" fill="#39ff6a">キ</tspan><tspan x="62" dy="16" fill="#39ff6a">エ</tspan><tspan x="62" dy="16" fill="#d2ffdc">フ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="4.97s" begin="-3.0s" repeatCount="indefinite"/></g>
+      <g opacity="0.8" fill="#00d936"><text x="86" y="0">A<tspan x="86" dy="16">メ</tspan><tspan x="86" dy="16">4</tspan><tspan x="86" dy="16">ヲ</tspan><tspan x="86" dy="16">テ</tspan><tspan x="86" dy="16">ン</tspan><tspan x="86" dy="16">ワ</tspan><tspan x="86" dy="16" fill="#39ff6a">ノ</tspan><tspan x="86" dy="16" fill="#39ff6a">ム</tspan><tspan x="86" dy="16" fill="#d2ffdc">ク</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="5.36s" begin="-4.58s" repeatCount="indefinite"/></g>
+      <g opacity="0.55" fill="#00d936"><text x="110" y="0">5<tspan x="110" dy="16">A</tspan><tspan x="110" dy="16">ム</tspan><tspan x="110" dy="16">ヒ</tspan><tspan x="110" dy="16">リ</tspan><tspan x="110" dy="16">カ</tspan><tspan x="110" dy="16">フ</tspan><tspan x="110" dy="16">ウ</tspan><tspan x="110" dy="16">ラ</tspan><tspan x="110" dy="16" fill="#39ff6a">D</tspan><tspan x="110" dy="16" fill="#39ff6a">ム</tspan><tspan x="110" dy="16" fill="#d2ffdc">キ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="4.38s" begin="-2.34s" repeatCount="indefinite"/></g>
+      <g opacity="0.74" fill="#00d936"><text x="134" y="0">ハ<tspan x="134" dy="16">9</tspan><tspan x="134" dy="16">C</tspan><tspan x="134" dy="16">4</tspan><tspan x="134" dy="16">チ</tspan><tspan x="134" dy="16">ミ</tspan><tspan x="134" dy="16" fill="#39ff6a">タ</tspan><tspan x="134" dy="16" fill="#39ff6a">ホ</tspan><tspan x="134" dy="16" fill="#d2ffdc">ミ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="5.16s" begin="-2.93s" repeatCount="indefinite"/></g>
+      <g opacity="0.61" fill="#00d936"><text x="158" y="0">ヒ<tspan x="158" dy="16">タ</tspan><tspan x="158" dy="16">9</tspan><tspan x="158" dy="16">コ</tspan><tspan x="158" dy="16">オ</tspan><tspan x="158" dy="16">ス</tspan><tspan x="158" dy="16">ツ</tspan><tspan x="158" dy="16">テ</tspan><tspan x="158" dy="16">0</tspan><tspan x="158" dy="16">キ</tspan><tspan x="158" dy="16" fill="#39ff6a">B</tspan><tspan x="158" dy="16" fill="#39ff6a">A</tspan><tspan x="158" dy="16" fill="#d2ffdc">5</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-218; 0,220" dur="4.24s" begin="-3.81s" repeatCount="indefinite"/></g>
+      <g opacity="0.6" fill="#00d936"><text x="182" y="0">ス<tspan x="182" dy="16">ム</tspan><tspan x="182" dy="16">レ</tspan><tspan x="182" dy="16">ス</tspan><tspan x="182" dy="16">ヤ</tspan><tspan x="182" dy="16">1</tspan><tspan x="182" dy="16">テ</tspan><tspan x="182" dy="16">4</tspan><tspan x="182" dy="16">0</tspan><tspan x="182" dy="16" fill="#39ff6a">ミ</tspan><tspan x="182" dy="16" fill="#39ff6a">ナ</tspan><tspan x="182" dy="16" fill="#d2ffdc">シ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="3.3s" begin="-1.83s" repeatCount="indefinite"/></g>
+      <g opacity="0.5" fill="#00d936"><text x="206" y="0">ツ<tspan x="206" dy="16">ン</tspan><tspan x="206" dy="16">テ</tspan><tspan x="206" dy="16">0</tspan><tspan x="206" dy="16">リ</tspan><tspan x="206" dy="16">8</tspan><tspan x="206" dy="16">ア</tspan><tspan x="206" dy="16">ス</tspan><tspan x="206" dy="16">ヲ</tspan><tspan x="206" dy="16">ヨ</tspan><tspan x="206" dy="16" fill="#39ff6a">ヘ</tspan><tspan x="206" dy="16" fill="#39ff6a">カ</tspan><tspan x="206" dy="16" fill="#d2ffdc">ヘ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-218; 0,220" dur="3.44s" begin="-2.2s" repeatCount="indefinite"/></g>
+      <g opacity="0.46" fill="#00d936"><text x="230" y="0">キ<tspan x="230" dy="16">ソ</tspan><tspan x="230" dy="16">ソ</tspan><tspan x="230" dy="16">6</tspan><tspan x="230" dy="16">ト</tspan><tspan x="230" dy="16">ミ</tspan><tspan x="230" dy="16">0</tspan><tspan x="230" dy="16">ハ</tspan><tspan x="230" dy="16">ネ</tspan><tspan x="230" dy="16" fill="#39ff6a">ヨ</tspan><tspan x="230" dy="16" fill="#39ff6a">D</tspan><tspan x="230" dy="16" fill="#d2ffdc">ン</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="5.25s" begin="-0.45s" repeatCount="indefinite"/></g>
+      <g opacity="0.4" fill="#00d936"><text x="254" y="0">キ<tspan x="254" dy="16">レ</tspan><tspan x="254" dy="16">ア</tspan><tspan x="254" dy="16">フ</tspan><tspan x="254" dy="16">ヒ</tspan><tspan x="254" dy="16">0</tspan><tspan x="254" dy="16">ク</tspan><tspan x="254" dy="16">カ</tspan><tspan x="254" dy="16" fill="#39ff6a">フ</tspan><tspan x="254" dy="16" fill="#39ff6a">キ</tspan><tspan x="254" dy="16" fill="#d2ffdc">ウ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="5.12s" begin="-2.31s" repeatCount="indefinite"/></g>
+      <g opacity="0.52" fill="#00d936"><text x="278" y="0">ハ<tspan x="278" dy="16">ソ</tspan><tspan x="278" dy="16">6</tspan><tspan x="278" dy="16">ホ</tspan><tspan x="278" dy="16">6</tspan><tspan x="278" dy="16">E</tspan><tspan x="278" dy="16">ヌ</tspan><tspan x="278" dy="16" fill="#39ff6a">サ</tspan><tspan x="278" dy="16" fill="#39ff6a">サ</tspan><tspan x="278" dy="16" fill="#d2ffdc">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="2.8s" begin="-0.67s" repeatCount="indefinite"/></g>
+      <g opacity="0.53" fill="#00d936"><text x="302" y="0">サ<tspan x="302" dy="16">カ</tspan><tspan x="302" dy="16">D</tspan><tspan x="302" dy="16">レ</tspan><tspan x="302" dy="16">シ</tspan><tspan x="302" dy="16">ホ</tspan><tspan x="302" dy="16">ヌ</tspan><tspan x="302" dy="16" fill="#39ff6a">ヌ</tspan><tspan x="302" dy="16" fill="#39ff6a">3</tspan><tspan x="302" dy="16" fill="#d2ffdc">タ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="3.79s" begin="-1.77s" repeatCount="indefinite"/></g>
+      <g opacity="0.58" fill="#00d936"><text x="326" y="0">ク<tspan x="326" dy="16">2</tspan><tspan x="326" dy="16">サ</tspan><tspan x="326" dy="16">オ</tspan><tspan x="326" dy="16">1</tspan><tspan x="326" dy="16">コ</tspan><tspan x="326" dy="16">ヘ</tspan><tspan x="326" dy="16">ト</tspan><tspan x="326" dy="16" fill="#39ff6a">E</tspan><tspan x="326" dy="16" fill="#39ff6a">8</tspan><tspan x="326" dy="16" fill="#d2ffdc">7</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="3.11s" begin="-1.44s" repeatCount="indefinite"/></g>
+      <g opacity="0.37" fill="#00d936"><text x="350" y="0">0<tspan x="350" dy="16">B</tspan><tspan x="350" dy="16">ミ</tspan><tspan x="350" dy="16">4</tspan><tspan x="350" dy="16">モ</tspan><tspan x="350" dy="16">0</tspan><tspan x="350" dy="16" fill="#39ff6a">8</tspan><tspan x="350" dy="16" fill="#39ff6a">ツ</tspan><tspan x="350" dy="16" fill="#d2ffdc">ヌ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="5.02s" begin="-4.53s" repeatCount="indefinite"/></g>
+      <g opacity="0.53" fill="#00d936"><text x="374" y="0">カ<tspan x="374" dy="16">ラ</tspan><tspan x="374" dy="16">カ</tspan><tspan x="374" dy="16">オ</tspan><tspan x="374" dy="16">7</tspan><tspan x="374" dy="16">テ</tspan><tspan x="374" dy="16">カ</tspan><tspan x="374" dy="16" fill="#39ff6a">ケ</tspan><tspan x="374" dy="16" fill="#39ff6a">ニ</tspan><tspan x="374" dy="16" fill="#d2ffdc">キ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="3.21s" begin="-0.19s" repeatCount="indefinite"/></g>
+      <g opacity="0.44" fill="#00d936"><text x="398" y="0">ホ<tspan x="398" dy="16">エ</tspan><tspan x="398" dy="16">ケ</tspan><tspan x="398" dy="16">F</tspan><tspan x="398" dy="16">ラ</tspan><tspan x="398" dy="16">ミ</tspan><tspan x="398" dy="16">ノ</tspan><tspan x="398" dy="16">ラ</tspan><tspan x="398" dy="16">ヘ</tspan><tspan x="398" dy="16" fill="#39ff6a">ミ</tspan><tspan x="398" dy="16" fill="#39ff6a">C</tspan><tspan x="398" dy="16" fill="#d2ffdc">ソ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="2.79s" begin="-2.4s" repeatCount="indefinite"/></g>
+      <g opacity="0.59" fill="#00d936"><text x="422" y="0">ク<tspan x="422" dy="16">1</tspan><tspan x="422" dy="16">4</tspan><tspan x="422" dy="16">サ</tspan><tspan x="422" dy="16">ク</tspan><tspan x="422" dy="16">ハ</tspan><tspan x="422" dy="16">ミ</tspan><tspan x="422" dy="16">ソ</tspan><tspan x="422" dy="16">ロ</tspan><tspan x="422" dy="16">キ</tspan><tspan x="422" dy="16" fill="#39ff6a">ホ</tspan><tspan x="422" dy="16" fill="#39ff6a">ン</tspan><tspan x="422" dy="16" fill="#d2ffdc">モ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-218; 0,220" dur="4.41s" begin="-2.02s" repeatCount="indefinite"/></g>
+      <g opacity="0.41" fill="#00d936"><text x="446" y="0">1<tspan x="446" dy="16">ユ</tspan><tspan x="446" dy="16">シ</tspan><tspan x="446" dy="16">タ</tspan><tspan x="446" dy="16">ミ</tspan><tspan x="446" dy="16">ス</tspan><tspan x="446" dy="16" fill="#39ff6a">シ</tspan><tspan x="446" dy="16" fill="#39ff6a">ツ</tspan><tspan x="446" dy="16" fill="#d2ffdc">ム</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="3.83s" begin="-2.08s" repeatCount="indefinite"/></g>
+      <g opacity="0.38" fill="#00d936"><text x="470" y="0">ミ<tspan x="470" dy="16">8</tspan><tspan x="470" dy="16">マ</tspan><tspan x="470" dy="16">オ</tspan><tspan x="470" dy="16">コ</tspan><tspan x="470" dy="16">0</tspan><tspan x="470" dy="16">メ</tspan><tspan x="470" dy="16" fill="#39ff6a">エ</tspan><tspan x="470" dy="16" fill="#39ff6a">0</tspan><tspan x="470" dy="16" fill="#d2ffdc">ル</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="4.29s" begin="-3.08s" repeatCount="indefinite"/></g>
+      <g opacity="0.54" fill="#00d936"><text x="494" y="0">0<tspan x="494" dy="16">1</tspan><tspan x="494" dy="16">ス</tspan><tspan x="494" dy="16">ク</tspan><tspan x="494" dy="16">ツ</tspan><tspan x="494" dy="16">ウ</tspan><tspan x="494" dy="16" fill="#39ff6a">ン</tspan><tspan x="494" dy="16" fill="#39ff6a">チ</tspan><tspan x="494" dy="16" fill="#d2ffdc">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="4.38s" begin="-1.15s" repeatCount="indefinite"/></g>
+      <g opacity="0.59" fill="#00d936"><text x="518" y="0">エ<tspan x="518" dy="16">ワ</tspan><tspan x="518" dy="16">ノ</tspan><tspan x="518" dy="16">ホ</tspan><tspan x="518" dy="16">シ</tspan><tspan x="518" dy="16">ワ</tspan><tspan x="518" dy="16" fill="#39ff6a">E</tspan><tspan x="518" dy="16" fill="#39ff6a">ツ</tspan><tspan x="518" dy="16" fill="#d2ffdc">ヘ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="2.72s" begin="-0.99s" repeatCount="indefinite"/></g>
+      <g opacity="0.58" fill="#00d936"><text x="542" y="0">イ<tspan x="542" dy="16">ナ</tspan><tspan x="542" dy="16">ル</tspan><tspan x="542" dy="16">E</tspan><tspan x="542" dy="16">ホ</tspan><tspan x="542" dy="16">ム</tspan><tspan x="542" dy="16" fill="#39ff6a">テ</tspan><tspan x="542" dy="16" fill="#39ff6a">シ</tspan><tspan x="542" dy="16" fill="#d2ffdc">A</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="5.33s" begin="-4.32s" repeatCount="indefinite"/></g>
+      <g opacity="0.56" fill="#00d936"><text x="566" y="0">4<tspan x="566" dy="16">ロ</tspan><tspan x="566" dy="16">ヨ</tspan><tspan x="566" dy="16">フ</tspan><tspan x="566" dy="16">ヒ</tspan><tspan x="566" dy="16" fill="#39ff6a">イ</tspan><tspan x="566" dy="16" fill="#39ff6a">ヌ</tspan><tspan x="566" dy="16" fill="#d2ffdc">D</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-138; 0,220" dur="5.0s" begin="-1.11s" repeatCount="indefinite"/></g>
+      <g opacity="0.55" fill="#00d936"><text x="590" y="0">ロ<tspan x="590" dy="16">D</tspan><tspan x="590" dy="16">ル</tspan><tspan x="590" dy="16">イ</tspan><tspan x="590" dy="16">ス</tspan><tspan x="590" dy="16">ミ</tspan><tspan x="590" dy="16">ナ</tspan><tspan x="590" dy="16" fill="#39ff6a">ミ</tspan><tspan x="590" dy="16" fill="#39ff6a">ウ</tspan><tspan x="590" dy="16" fill="#d2ffdc">シ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="3.38s" begin="-0.23s" repeatCount="indefinite"/></g>
+      <g opacity="0.42" fill="#00d936"><text x="614" y="0">ス<tspan x="614" dy="16">B</tspan><tspan x="614" dy="16">ヌ</tspan><tspan x="614" dy="16">マ</tspan><tspan x="614" dy="16">エ</tspan><tspan x="614" dy="16">1</tspan><tspan x="614" dy="16">0</tspan><tspan x="614" dy="16">ネ</tspan><tspan x="614" dy="16">ヲ</tspan><tspan x="614" dy="16" fill="#39ff6a">1</tspan><tspan x="614" dy="16" fill="#39ff6a">キ</tspan><tspan x="614" dy="16" fill="#d2ffdc">ル</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="3.82s" begin="-2.78s" repeatCount="indefinite"/></g>
+      <g opacity="0.53" fill="#00d936"><text x="638" y="0">ユ<tspan x="638" dy="16">ヨ</tspan><tspan x="638" dy="16">E</tspan><tspan x="638" dy="16">リ</tspan><tspan x="638" dy="16">D</tspan><tspan x="638" dy="16">ヤ</tspan><tspan x="638" dy="16">ソ</tspan><tspan x="638" dy="16">ヌ</tspan><tspan x="638" dy="16">F</tspan><tspan x="638" dy="16" fill="#39ff6a">A</tspan><tspan x="638" dy="16" fill="#39ff6a">ナ</tspan><tspan x="638" dy="16" fill="#d2ffdc">ユ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-202; 0,220" dur="3.48s" begin="-2.95s" repeatCount="indefinite"/></g>
+      <g opacity="0.4" fill="#00d936"><text x="662" y="0">1<tspan x="662" dy="16">リ</tspan><tspan x="662" dy="16">5</tspan><tspan x="662" dy="16">2</tspan><tspan x="662" dy="16">2</tspan><tspan x="662" dy="16">ハ</tspan><tspan x="662" dy="16">6</tspan><tspan x="662" dy="16">ト</tspan><tspan x="662" dy="16" fill="#39ff6a">ケ</tspan><tspan x="662" dy="16" fill="#39ff6a">モ</tspan><tspan x="662" dy="16" fill="#d2ffdc">ル</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="4.13s" begin="-0.0s" repeatCount="indefinite"/></g>
+      <g opacity="0.52" fill="#00d936"><text x="686" y="0">ヒ<tspan x="686" dy="16">ネ</tspan><tspan x="686" dy="16">チ</tspan><tspan x="686" dy="16">イ</tspan><tspan x="686" dy="16">エ</tspan><tspan x="686" dy="16" fill="#39ff6a">ホ</tspan><tspan x="686" dy="16" fill="#39ff6a">6</tspan><tspan x="686" dy="16" fill="#d2ffdc">ク</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-138; 0,220" dur="4.89s" begin="-3.67s" repeatCount="indefinite"/></g>
+      <g opacity="0.38" fill="#00d936"><text x="710" y="0">B<tspan x="710" dy="16">9</tspan><tspan x="710" dy="16">D</tspan><tspan x="710" dy="16">ホ</tspan><tspan x="710" dy="16">チ</tspan><tspan x="710" dy="16">0</tspan><tspan x="710" dy="16">シ</tspan><tspan x="710" dy="16">0</tspan><tspan x="710" dy="16" fill="#39ff6a">ヒ</tspan><tspan x="710" dy="16" fill="#39ff6a">ナ</tspan><tspan x="710" dy="16" fill="#d2ffdc">5</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="3.76s" begin="-2.37s" repeatCount="indefinite"/></g>
+      <g opacity="0.5" fill="#00d936"><text x="734" y="0">タ<tspan x="734" dy="16">5</tspan><tspan x="734" dy="16">ラ</tspan><tspan x="734" dy="16">2</tspan><tspan x="734" dy="16">0</tspan><tspan x="734" dy="16" fill="#39ff6a">3</tspan><tspan x="734" dy="16" fill="#39ff6a">テ</tspan><tspan x="734" dy="16" fill="#d2ffdc">6</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-138; 0,220" dur="4.16s" begin="-3.82s" repeatCount="indefinite"/></g>
+      <g opacity="0.71" fill="#00d936"><text x="758" y="0">8<tspan x="758" dy="16">ヘ</tspan><tspan x="758" dy="16">メ</tspan><tspan x="758" dy="16">2</tspan><tspan x="758" dy="16">ク</tspan><tspan x="758" dy="16">モ</tspan><tspan x="758" dy="16">ヘ</tspan><tspan x="758" dy="16">ム</tspan><tspan x="758" dy="16" fill="#39ff6a">ル</tspan><tspan x="758" dy="16" fill="#39ff6a">ラ</tspan><tspan x="758" dy="16" fill="#d2ffdc">ケ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="3.33s" begin="-0.82s" repeatCount="indefinite"/></g>
+      <g opacity="0.51" fill="#00d936"><text x="782" y="0">ハ<tspan x="782" dy="16">キ</tspan><tspan x="782" dy="16">F</tspan><tspan x="782" dy="16">E</tspan><tspan x="782" dy="16">ル</tspan><tspan x="782" dy="16">5</tspan><tspan x="782" dy="16" fill="#39ff6a">F</tspan><tspan x="782" dy="16" fill="#39ff6a">カ</tspan><tspan x="782" dy="16" fill="#d2ffdc">ノ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-154; 0,220" dur="3.02s" begin="-1.16s" repeatCount="indefinite"/></g>
+      <g opacity="0.83" fill="#00d936"><text x="806" y="0">ア<tspan x="806" dy="16">A</tspan><tspan x="806" dy="16">7</tspan><tspan x="806" dy="16">0</tspan><tspan x="806" dy="16">ワ</tspan><tspan x="806" dy="16">ユ</tspan><tspan x="806" dy="16">B</tspan><tspan x="806" dy="16">F</tspan><tspan x="806" dy="16" fill="#39ff6a">ヒ</tspan><tspan x="806" dy="16" fill="#39ff6a">8</tspan><tspan x="806" dy="16" fill="#d2ffdc">ヒ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="3.69s" begin="-2.84s" repeatCount="indefinite"/></g>
+      <g opacity="0.58" fill="#00d936"><text x="830" y="0">D<tspan x="830" dy="16">ト</tspan><tspan x="830" dy="16">5</tspan><tspan x="830" dy="16">ソ</tspan><tspan x="830" dy="16">イ</tspan><tspan x="830" dy="16">C</tspan><tspan x="830" dy="16">イ</tspan><tspan x="830" dy="16" fill="#39ff6a">ケ</tspan><tspan x="830" dy="16" fill="#39ff6a">0</tspan><tspan x="830" dy="16" fill="#d2ffdc">タ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="3.82s" begin="-0.11s" repeatCount="indefinite"/></g>
+      <g opacity="0.58" fill="#00d936"><text x="854" y="0">4<tspan x="854" dy="16">リ</tspan><tspan x="854" dy="16">レ</tspan><tspan x="854" dy="16">A</tspan><tspan x="854" dy="16">メ</tspan><tspan x="854" dy="16">F</tspan><tspan x="854" dy="16">マ</tspan><tspan x="854" dy="16">ケ</tspan><tspan x="854" dy="16" fill="#39ff6a">6</tspan><tspan x="854" dy="16" fill="#39ff6a">ア</tspan><tspan x="854" dy="16" fill="#d2ffdc">オ</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-186; 0,220" dur="3.11s" begin="-0.81s" repeatCount="indefinite"/></g>
+      <g opacity="0.83" fill="#00d936"><text x="878" y="0">エ<tspan x="878" dy="16">イ</tspan><tspan x="878" dy="16">ホ</tspan><tspan x="878" dy="16">ネ</tspan><tspan x="878" dy="16">ア</tspan><tspan x="878" dy="16">ツ</tspan><tspan x="878" dy="16">ヘ</tspan><tspan x="878" dy="16" fill="#39ff6a">ソ</tspan><tspan x="878" dy="16" fill="#39ff6a">6</tspan><tspan x="878" dy="16" fill="#d2ffdc">ス</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-170; 0,220" dur="3.23s" begin="-0.22s" repeatCount="indefinite"/></g>
     </g>
 
     <!-- Sweeping Cyber Scanline -->
-    <rect x="0" y="-20" width="900" height="24" fill="url(#scanGrad)">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,225" dur="3.6s" repeatCount="indefinite"/>
+    <rect x="0" y="-24" width="900" height="24" fill="url(#scanGrad)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,230" dur="3.4s" repeatCount="indefinite"/>
     </rect>
 
     <rect width="900" height="200" fill="url(#fadeMask)"/>
 
-    <!-- Center Readability Backdrop -->
-    <rect x="160" y="44" width="580" height="112" rx="10" fill="#030906" fill-opacity="0.86" stroke="#18472c" stroke-width="1"/>
+    <!-- Translucent Center Scrim (lets Matrix rain show right behind text) -->
+    <ellipse cx="450" cy="100" rx="340" ry="72" fill="url(#textBackdrop)"/>
+    <rect x="145" y="42" width="610" height="116" rx="10" fill="#030a06" fill-opacity="0.42" stroke="#184a2d" stroke-width="1"/>
 
     <!-- Pulsing Corner Brackets -->
-    <g fill="none" stroke="#00ff41" stroke-width="2">
-      <path d="M 160 64 L 160 44 L 180 44"/>
-      <path d="M 720 44 L 740 44 L 740 64"/>
-      <path d="M 160 136 L 160 156 L 180 156"/>
-      <path d="M 720 156 L 740 156 L 740 136"/>
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    <g fill="none" stroke="#00ff41" stroke-width="2.2">
+      <path d="M 145 64 L 145 42 L 167 42"/>
+      <path d="M 733 42 L 755 42 L 755 64"/>
+      <path d="M 145 136 L 145 158 L 167 158"/>
+      <path d="M 733 158 L 755 158 L 755 136"/>
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
     </g>
 
     <!-- Main Name -->
-    <text x="450" y="96" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#e6edf3" filter="url(#glow)">
+    <text x="450" y="96" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#f0f6fc" filter="url(#textShadow)">
       SURESH KISHOR SAVANT
     </text>
 
     <!-- Subtitle -->
-    <text x="450" y="128" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#00ff41">
+    <text x="450" y="128" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#00ff41" filter="url(#glow)">
       FULL STACK DEVELOPER  //  JAVA &amp; PYTHON BACKEND  //  SOFTWARE ENGINEER
     </text>
   </g>
 
-  <rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="none" stroke="#163824" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="none" stroke="#1b472d" stroke-width="1"/>
 </svg>
