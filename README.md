@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Matrix Header Banner -->
-<img src="./assets/header-banner.svg" alt="Suresh Kishor Savant - Full Stack Developer" width="100%" />
+<img src="./assets/header-banner.svg?v=3" alt="Suresh Kishor Savant - Full Stack Developer" width="100%" />
 
 <!-- Live Typing SVG Tagline -->
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <!-- Animated Neofetch Terminal Profile Card -->
-<img src="./assets/terminal-profile.svg" alt="Terminal Profile - Suresh Kishor Savant" width="100%" />
+<img src="./assets/terminal-profile.svg?v=3" alt="Terminal Profile - Suresh Kishor Savant" width="100%" />
 
 <br/>
 
@@ -31,7 +31,7 @@
 ### `> System Overview // About Me`
 
 <div align="center">
-  <img src="./assets/about-hud.svg" alt="System Overview" width="100%" />
+  <img src="./assets/about-hud.svg?v=3" alt="System Overview" width="100%" />
 </div>
 
 <br/>
@@ -39,24 +39,24 @@
 ### `> Engineering Trajectories & Core Focus`
 
 <div align="center">
-  <img src="./assets/trajectories-banner.svg" alt="Engineering Trajectories" width="100%" />
+  <img src="./assets/trajectories-banner.svg?v=3" alt="Engineering Trajectories" width="100%" />
 </div>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/pillar-backend.svg" alt="Java and Backend Engineering" width="100%" />
+      <img src="./assets/pillar-backend.svg?v=3" alt="Java and Backend Engineering" width="100%" />
     </td>
     <td width="50%" align="center">
-      <img src="./assets/pillar-fullstack.svg" alt="Full-Stack SaaS and Applied AI" width="100%" />
+      <img src="./assets/pillar-fullstack.svg?v=3" alt="Full-Stack SaaS and Applied AI" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/pillar-databases.svg" alt="Databases, Security and Auth" width="100%" />
+      <img src="./assets/pillar-databases.svg?v=3" alt="Databases, Security and Auth" width="100%" />
     </td>
     <td width="50%" align="center">
-      <img src="./assets/pillar-fundamentals.svg" alt="CS Core, Testing and CI/CD" width="100%" />
+      <img src="./assets/pillar-fundamentals.svg?v=3" alt="CS Core, Testing and CI/CD" width="100%" />
     </td>
   </tr>
 </table>
@@ -69,24 +69,24 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/sureshsavant576-create/dark-lord">
-        <img src="./assets/project-sanket.svg" alt="Sanket AI" width="100%" />
+        <img src="./assets/project-sanket.svg?v=3" alt="Sanket AI" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/sureshsavant576-create/Dark_LOrd">
-        <img src="./assets/project-lablink.svg" alt="LabLink" width="100%" />
+        <img src="./assets/project-lablink.svg?v=3" alt="LabLink" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/sureshsavant576-create/fuzzy-octo-succotash">
-        <img src="./assets/project-vizu.svg" alt="Vizu" width="100%" />
+        <img src="./assets/project-vizu.svg?v=3" alt="Vizu" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/sureshsavant576-create">
-        <img src="./assets/project-achievements.svg" alt="Hackathons and Highlights" width="100%" />
+        <img src="./assets/project-achievements.svg?v=3" alt="Hackathons and Highlights" width="100%" />
       </a>
     </td>
   </tr>
@@ -97,7 +97,7 @@
 ### `> Tech Arsenal`
 
 <div align="center">
-  <img src="./assets/tech-arsenal-banner.svg" alt="Tech Arsenal" width="100%" />
+  <img src="./assets/tech-arsenal-banner.svg?v=3" alt="Tech Arsenal" width="100%" />
   <br/><br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,py,ts,react,postgres&perline=5&theme=dark" alt="Tech Stack Icons" />
