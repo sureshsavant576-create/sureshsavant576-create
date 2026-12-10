@@ -1,140 +1,150 @@
-<div align="center">
+<!--Banner-->
+![Suresh Kishor Savant Banner](./banner.svg)
 
-<!-- System Architecture Blueprint Header -->
-<img src="./assets/header-banner.svg?v=4" alt="Suresh Kishor Savant - System Architecture Blueprint" width="100%" />
-
-<!-- Live Typing SVG Tagline -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Java+%26+Python+Backend;Building+Spring+Boot+%26+FastAPI+REST+Architectures;Next.js+%2B+React+%2B+PostgreSQL+%2F+pgvector;Docker%2C+CI%2FCD+%26+Scalable+Systems" alt="Typing SVG" />
-</p>
-
-<!-- Blueprint Spec Console + Animated Octocat -->
-<img src="./assets/terminal-profile.svg?v=4" alt="Blueprint Spec - Suresh Kishor Savant" width="100%" />
-
-<br/>
-
-<!-- Badges Row -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sureshsavant576-create&label=PROFILE+VIEWS&color=0284c7&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/sureshsavant576-create">
-    <img src="https://img.shields.io/github/followers/sureshsavant576-create?label=FOLLOWERS&style=for-the-badge&color=0284c7&labelColor=061121" alt="GitHub Followers" />
-  </a>
-  <a href="mailto:sureshsavant576@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-sureshsavant576%40gmail.com-0284c7?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=061121" alt="Email" />
-  </a>
-</p>
-
+<!--Night Owl image-->
+<div>
+  <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png" alt="Developer Owl" />
 </div>
+
+<!--Header Name-->
+# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ sᴜʀᴇsʜ!
+*Full Stack Developer (Java / Python / TypeScript)*
+<br />
+
+<!--Start Intro-->
+<p align="left">I am a Full Stack Developer and Software Engineer building scalable web applications and backend systems with Java, Spring Boot, Python (FastAPI), React, Next.js, TypeScript, and PostgreSQL.</p>
+
+- ⚡ Architecting multi-tenant SaaS platforms, REST APIs, and relational database schemas.
+- 🛠️ Building backend services with **Java**, **Spring Boot**, **FastAPI**, and **Node.js**.
+- 🎨 Crafting modern frontends with **React**, **Next.js**, and **TypeScript**.
+- 🗄️ Designing secure data pipelines with **PostgreSQL (Supabase / pgvector)** and **SQLite**.
+- 🐳 Shipping containerized, tested systems with **Docker**, **Jenkins CI/CD**, and **Pytest**.
+- 📫 Reach me at **sureshsavant576@gmail.com**.
+<!--End Intro-->
+
+<!--Profile Count Badge-->
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=sureshsavant576-create&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="sureshsavant576-create" />
+</p>
 
 ---
 
-### `> Blueprint // Architecture Spec`
+<!--Languages and Tools Section-->
+<h2 align="center">Tᴇᴄʜ sᴛᴀᴄᴋ &amp; Pʀᴏᴊᴇᴄᴛs</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif" />
+  <img align="left" alt="Tech Stack Sphere" src="./Skills_Animation_White.gif" />
+</picture>
+<br />
 
-<div align="center">
-  <img src="./assets/about-hud.svg?v=4" alt="Architecture Specification" width="100%" />
-</div>
+<h3 align="left">Core Engineering Focus</h3>
+<ul align="left">
+  <li>Backend REST APIs &amp; RBAC systems with Java, Spring Boot, and FastAPI.</li>
+  <li>Multi-tenant Next.js / React applications with OpenCV &amp; OCR pipelines.</li>
+  <li>PostgreSQL (RLS, pgvector), SQLite schemas, and Dockerized deployments.</li>
+</ul>
 
-<br/>
+<h3 align="left">Featured Projects</h3>
+<ul align="left">
+  <li><a href="https://github.com/sureshsavant576-create/dark-lord">Sanket AI — Enterprise Brand Governance &amp; Design Inspection Platform</a></li>
+  <li><a href="https://github.com/sureshsavant576-create/Dark_LOrd">LabLink — Campus Laboratory Resource Exchange</a></li>
+  <li><a href="https://github.com/sureshsavant576-create/fuzzy-octo-succotash">Vizu — Reproducible Visual Task &amp; Benchmark Factory</a></li>
+</ul>
+<br />
+<br />
+<br />
+<br />
 
-### `> System Architecture & Core Modules`
+<!--Trophies Section-->
+<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
+<p align="center">
+  <a href="https://github.com/sureshsavant576-create">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=sureshsavant576-create&no-bg=true&row=2&column=6&margin-w=20&margin-h=20&theme=monokai" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-ruddy.vercel.app/?username=sureshsavant576-create&no-bg=true&row=2&column=6&margin-w=20&margin-h=20" />
+      <img alt="GitHub Trophies" src="https://github-profile-trophy-ruddy.vercel.app/?username=sureshsavant576-create&no-bg=true&no-frame=true&row=2&column=6&margin-w=20&margin-h=20" />
+    </picture>
+  </a>
+</p>
+<br />
 
-<div align="center">
-  <img src="./assets/trajectories-banner.svg?v=4" alt="System Architecture Diagram" width="100%" />
-</div>
+<!--Github stats Table-->
+<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 
-<table align="center" width="100%">
+<table width="100%">
   <tr>
-    <td width="50%" align="center">
-      <img src="./assets/pillar-backend.svg?v=4" alt="Java and Backend Services" width="100%" />
+    <td width="50%">
+      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/sureshsavant576-create">
+          <img align="center" src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=sureshsavant576-create&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
+        </a>
+      </p>
     </td>
-    <td width="50%" align="center">
-      <img src="./assets/pillar-fullstack.svg?v=4" alt="Full-Stack SaaS and CV Pipelines" width="100%" />
+    <td width="50%">
+      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
+      <p align="center">
+        <a href="https://github.com/sureshsavant576-create">
+          <img align="center" src="https://streak-stats.demolab.com/?user=sureshsavant576-create&theme=nightowl&bg_color=1e0626&border=c56a90&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff&currStreakLabel=c56a90" alt="Streak Stats" />
+        </a>
+      </p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <img src="./assets/pillar-databases.svg?v=4" alt="Data Layer, RLS and Auth" width="100%" />
+    <td width="50%">
+      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
+      <p align="center">
+        <a href="https://github.com/sureshsavant576-create/dark-lord">
+          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=sureshsavant576-create&repo=dark-lord&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Sanket AI" />
+        </a>
+      </p>
     </td>
-    <td width="50%" align="center">
-      <img src="./assets/pillar-fundamentals.svg?v=4" alt="Containers, Testing and CI/CD" width="100%" />
+    <td width="50%">
+      <h3 align="center"><strong>Fᴇᴀᴛᴜʀᴇᴅ Pʀᴏᴊᴇᴄᴛ</strong></h3>
+      <p align="center">
+        <a href="https://github.com/sureshsavant576-create/Dark_LOrd">
+          <img align="center" width="470" src="https://github-readme-stats-xi-seven-23.vercel.app/api/pin/?username=sureshsavant576-create&repo=Dark_LOrd&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="LabLink" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
+<br />
 
----
-
-### `> Production Services & Milestones`
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sureshsavant576-create/dark-lord">
-        <img src="./assets/project-sanket.svg?v=4" alt="Sanket AI" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sureshsavant576-create/Dark_LOrd">
-        <img src="./assets/project-lablink.svg?v=4" alt="LabLink" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sureshsavant576-create/fuzzy-octo-succotash">
-        <img src="./assets/project-vizu.svg?v=4" alt="Vizu" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sureshsavant576-create">
-        <img src="./assets/project-achievements.svg?v=4" alt="Hackathons and Highlights" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-### `> Core Tech Stack`
-
+<!--Contribution Graph-->
+<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-  <img src="./assets/tech-arsenal-banner.svg?v=4" alt="Core Tech Stack" width="100%" />
-  <br/><br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,ts,react,postgres&perline=5&theme=dark" alt="Tech Stack Icons" />
-  </a>
+  <img src="https://activity-graph-kappa.vercel.app/graph?username=sureshsavant576-create&bg_color=220a28&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" alt="Contribution Graph" />
 </div>
 
 ---
 
-### `> Contribution Snake`
+<!--Dynamic Quote card updates everyday-->
+<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 
+<!--STARTS_HERE_QUOTE_CARD-->
+<p align="center">
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Estee%20Lauder&quote=I%20didn't%20get%20there%20by%20wishing%20for%20it%20or%20hoping%20for%20it%2C%20but%20by%20working%20for%20it.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
+</p>
+<!--ENDS_HERE_QUOTE_CARD-->
+
+<!--Contact Section-->
+<h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝</h2>
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sureshsavant576-create/sureshsavant576-create/output/github-snake-dark.svg" width="100%" />
-  </picture>
+
+<a href="mailto:sureshsavant576@gmail.com" target="_blank">
+  <img src="./gmail.png" width="50" height="50" alt="sureshsavant576@gmail.com" style="margin-bottom: 5px;" />
+</a>
+
+<a href="https://github.com/sureshsavant576-create" target="_blank">
+  <img src="./github.png" width="50" height="50" alt="sureshsavant576-create" style="margin-bottom: 5px;" />
+</a>
+
 </div>
+<br />
 
----
-
-### `> System Telemetry & Streak`
-
-<div align="center">
-  <a href="https://github.com/sureshsavant576-create">
-    <img src="https://streak-stats.demolab.com?user=sureshsavant576-create&theme=dark&bg_color=061121&border=1e3a5f&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=6489b0" alt="GitHub Streak" />
-  </a>
-  <br/><br/>
-  <table align="center" width="100%">
-    <tr>
-      <td width="55%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=sureshsavant576-create&show_icons=true&bg_color=061121&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&border_color=1e3a5f" alt="GitHub Stats" width="100%" />
-      </td>
-      <td width="45%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sureshsavant576-create&layout=compact&bg_color=061121&title_color=38bdf8&text_color=cbd5e1&border_color=1e3a5f" alt="Top Languages" width="100%" />
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sureshsavant576-create&bg_color=061121&color=7dd3fc&line=38bdf8&point=bae6fd&area=true&area_color=0284c7&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" width="100%" />
-</div>
+<!--Footer-->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=65&section=footer" alt="Footer Wave" />
+</p>
