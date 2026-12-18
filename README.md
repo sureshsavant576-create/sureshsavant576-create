@@ -125,7 +125,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Tony%20Robbins&quote=In%20life%20you%20need%20either%20inspiration%20or%20desperation.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Morihei%20Ueshiba&quote=Those%20who%20are%20possessed%20by%20nothing%20possess%20everything.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
