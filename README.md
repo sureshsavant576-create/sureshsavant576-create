@@ -125,7 +125,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Morihei%20Ueshiba&quote=Those%20who%20are%20possessed%20by%20nothing%20possess%20everything.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Simon%20Sinek&quote=Dream%20big.%20Start%20small.%20But%20most%20of%20all%2C%20start.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
