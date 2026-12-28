@@ -125,7 +125,7 @@
 
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Eleanor%20Roosevelt&quote=Do%20not%20stop%20thinking%20of%20life%20as%20an%20adventure.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Carlos%20Ruiz%20Zafon&quote=Few%20things%20are%20more%20deceptive%20than%20memories.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90" alt="Thought of the Day" />
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
 
